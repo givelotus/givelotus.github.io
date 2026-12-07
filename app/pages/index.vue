@@ -29,6 +29,7 @@ const navGroups = [
     ],
   },
   { label: "Why Lotus", href: "#why-lotus" },
+  { label: "lotus.net ↗", href: "https://lotus.net", external: true },
 ];
 
 const footerColumns = [
@@ -41,10 +42,19 @@ const footerColumns = [
     ],
   },
   {
-    title: "Community & Links",
+    title: "Lotus Network",
     links: [
-      { label: "Telegram", href: "https://t.me/TheLotusNetwork", external: true },
-      { label: "Patreon", href: "https://www.patreon.com/c/givelotus", external: true },
+      { label: "lotus.net", href: "https://lotus.net", external: true },
+      { label: "Telegram (@TheLotusNetwork)", href: "https://t.me/TheLotusNetwork", external: true },
+      { label: "Discord (Lotusia)", href: "https://discord.gg/KECbh3JEmm", external: true },
+      { label: "Reddit (r/lotusproject)", href: "https://www.reddit.com/r/lotusproject/", external: true },
+      { label: "GitHub", href: "https://github.com/givelotus/lotus", external: true },
+      { label: "Patreon", href: "https://www.patreon.com/c/lotusnet", external: true },
+    ],
+  },
+  {
+    title: "Writing & Tools",
+    links: [
       { label: "#!blag", href: "https://schancel.github.io", external: true },
       { label: "Finch", href: "https://darwin-finch.github.io", external: true },
     ],
@@ -487,7 +497,7 @@ onBeforeUnmount(() => {
               t.me/TheLotusNetwork
             </a>
             <a
-              href="https://www.patreon.com/c/givelotus"
+              href="https://www.patreon.com/c/lotusnet"
               class="btn--patreon"
               target="_blank"
               rel="noopener noreferrer"
